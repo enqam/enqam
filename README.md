@@ -5,4 +5,3 @@ other things:
 - [riftline](https://enqam.github.io/riftline/)
 - [say-stuff](https://github.com/enqam/say-stuff)
 - [hito](https://hito.lengua.workers.dev/en/)
-- [enqam.com](https://enqam.com)
