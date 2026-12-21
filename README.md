@@ -1,4 +1,4 @@
-building [kcaly](https://kcaly.app) — a food diary for iPhone.
+building [kcaly](https://kcaly.app) a food diary for iPhone.
 
 other things:
 - [notch-grok](https://github.com/enqam/notch-grok) macOS notch focus callouts written by Grok
